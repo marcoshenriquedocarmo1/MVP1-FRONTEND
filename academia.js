@@ -60,8 +60,9 @@
 
                 const data = await response.json();
                 if (response.ok) {
-                console.log("Academia removida:", data);
+                alert("Academia removida com sucesso!");
                 listarAcademias(); // Atualiza a tabela
+                window.location.reload()
                 } else {
                 alert("Erro ao excluir academia: " + data.message);
                 }

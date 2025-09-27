@@ -100,6 +100,7 @@ async function deletarProfessor(nome) {
     const data = await response.json();
     if (response.ok) {
       listarProfessores();
+      window.location.reload()
     } else {
       alert("Erro ao excluir professor: " + data.message);
     }
